@@ -36,6 +36,28 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 - **Advertiser tracking**: `enableAdvertiserTracking()`, `disableAdvertiserTracking()` and `getAdvertiserTrackingStatus()`. On iOS 17 and later the status reflects App Tracking Transparency. On iOS 16 and earlier the setters change the Facebook SDK flag.
 - **Platforms**: iOS and Android. Uses the official Facebook SDKs. Event logging is not available on web.
 
+## Compatibility
+
+| Plugin version | Capacitor compatibility | Maintained |
+| -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\*                | ✅          |
+| v8.\*.\*       | v8.\*.\*                | On demand   |
+
+> **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (for example, plugin v9 for Capacitor 9).
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-facebook-analytics` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-facebook-analytics@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 ## Install
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
@@ -141,7 +163,7 @@ This plugin integrates the official Meta Facebook SDKs. Default versions:
 
 iOS requires **iOS 15.0** or newer, matching Facebook SDK 19 and this plugin's deployment target.
 
-**Breaking change (iOS):** This release raises the default `FBSDKCoreKit` pin to 19.x. Plugin major version follows Capacitor 8; native Facebook SDK major bumps ship in minor plugin releases rather than a new plugin major. If your app must keep Facebook SDK 18, pin `@capgo/capacitor-facebook-analytics` to the last published release before this SDK bump until you can move to SDK 19.
+**Breaking change (iOS):** This release raises the default `FBSDKCoreKit` pin to 19.x. Plugin major version follows Capacitor (v9 for Capacitor 9); native Facebook SDK major bumps ship in minor plugin releases rather than a new plugin major. If your app must keep Facebook SDK 18, pin `@capgo/capacitor-facebook-analytics` to the last published release before this SDK bump until you can move to SDK 19.
 
 ### Override the Android SDK version
 
