@@ -237,6 +237,16 @@ If Meta SDK setup is missing, event calls can still reject with a clear error, b
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-permissions`](https://github.com/Cap-go/capacitor-permissions) ([docs](https://capgo.app/docs/plugins/permissions/)) — Sets Meta/Facebook Advertiser Tracking Enabled flag (`enableAdvertiserTracking` / `disableAdvertiserTracking`) based on ATT consent. Pair with `capacitor-app-tracking-transparency` or `capacitor-permissions` to request iOS ATT before enabling Meta advertiser tracking.
+- [`@capgo/capacitor-app-tracking-transparency`](https://github.com/Cap-go/capacitor-app-tracking-transparency) ([docs](https://capgo.app/docs/plugins/app-tracking-transparency/)) — Request iOS ATT consent with `capacitor-app-tracking-transparency`, then pass the result to `capacitor-facebook-analytics` (`enableAdvertiserTracking`).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`initAppEvents()`](#initappevents)
