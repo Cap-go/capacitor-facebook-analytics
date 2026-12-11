@@ -235,8 +235,6 @@ This usually means Capacitor did not register the native Android plugin. Check t
 
 If Meta SDK setup is missing, event calls can still reject with a clear error, but the plugin itself should register on Android once sync succeeds.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -246,6 +244,8 @@ If Meta SDK setup is missing, event calls can still reject with a clear error, b
 - [`@capgo/capacitor-app-tracking-transparency`](https://github.com/Cap-go/capacitor-app-tracking-transparency) ([docs](https://capgo.app/docs/plugins/app-tracking-transparency/)) — Request iOS ATT consent with `capacitor-app-tracking-transparency`, then pass the result to `capacitor-facebook-analytics` (`enableAdvertiserTracking`).
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
